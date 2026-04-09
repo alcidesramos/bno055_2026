@@ -1,0 +1,16 @@
+../Core/LIBRERIAS/bno055.c:88:9:BNO055_INIT	32	static
+../Core/LIBRERIAS/bno055.c:166:6:BNO055_Modo	40	static
+../Core/LIBRERIAS/bno055.c:189:9:BNO055_INIT1	32	static
+../Core/LIBRERIAS/bno055.c:220:6:BNO055_Lee_Aceleracion	40	static
+../Core/LIBRERIAS/bno055.c:237:6:BNO055_Lee_Aceleracion_lineal	40	static
+../Core/LIBRERIAS/bno055.c:256:6:BNO055_Lee_Giro	40	static
+../Core/LIBRERIAS/bno055.c:272:6:BNO055_Lee_Magnetometro	40	static
+../Core/LIBRERIAS/bno055.c:286:6:BNO055_LEE_DATOS_CRUDOS	32	static
+../Core/LIBRERIAS/bno055.c:307:6:BNO055_LEE_DATOS_CRUDOS_Prom	80	static
+../Core/LIBRERIAS/bno055.c:358:6:BNO055_Lee_Euler	32	static
+../Core/LIBRERIAS/bno055.c:374:6:BNO055_Lee_Quaternion	32	static
+../Core/LIBRERIAS/bno055.c:387:6:QuaternionToEuler	24	static
+../Core/LIBRERIAS/bno055.c:402:6:BNO055_Offset_Carga	48	static
+../Core/LIBRERIAS/bno055.c:441:6:BNO055_Offset_Carga_Promedio	128	static
+../Core/LIBRERIAS/bno055.c:511:6:BNO055_Lee_calibracion	32	static
+../Core/LIBRERIAS/bno055.c:526:9:BNO055_Calibra	24	static
